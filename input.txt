@@ -1,0 +1,90 @@
+Number of steps: 10
+Origin: A
+Destination: H
+
+Step 1 origin: A
+Step 1 destination: B
+Constraint(s): red light, car accident
+Prerequisite(s): car turns on, gas in tank
+Probability of "red light": 0.2
+Probability of "car accident": 0.2
+Probability of "car turns on": 0.9
+Probability of "gas in tank": 0.8
+
+Step 2 origin: A
+Step 2 destination: C
+Constraint(s): road closure, traffic
+Prerequisite(s): gas in tank
+Probability of "road closure": 0.1
+Probability of "traffic": 0.1
+Probability of "gas in tank": 0.9
+
+Step 3 origin: B
+Step 3 destination: D
+Constraint(s): traffic, car accident
+Prerequisite(s): gas in tank
+Probability of "traffic": 0.4
+Probability of "car accident": 0.2
+Probability of "gas in tank": 0.8
+
+Step 4 origin: B
+Step 4 destination: E
+Constraint(s): red light, detour
+Prerequisite(s): car turns on, gas in tank
+Probability of "red light": 0.3
+Probability of "detour": 0.1
+Probability of "car turns on": 0.9
+Probability of "gas in tank": 0.8
+
+Step 5 origin: C
+Step 5 destination: F
+Constraint(s): car accident, road closure
+Prerequisite(s): gas in tank
+Probability of "car accident": 0.2
+Probability of "road closure": 0.3
+Probability of "gas in tank": 0.9
+
+Step 6 origin: D
+Step 6 destination: G
+Constraint(s): traffic, construction
+Prerequisite(s): gas in tank
+Probability of "traffic": 0.4
+Probability of "construction": 0.3
+Probability of "gas in tank": 0.8
+
+Step 7 origin: E
+Step 7 destination: G
+Constraint(s): car accident, traffic
+Prerequisite(s): gas in tank
+Probability of "car accident": 0.3
+Probability of "traffic": 0.4
+Probability of "gas in tank": 0.9
+
+Step 8 origin: F
+Step 8 destination: G
+Constraint(s): detour, construction
+Prerequisite(s): gas in tank
+Probability of "detour": 0.5
+Probability of "construction": 0.3
+Probability of "gas in tank": 0.7
+
+Step 9 origin: G
+Step 9 destination: H
+Constraint(s): traffic, road closure
+Prerequisite(s): gas in tank
+Probability of "traffic": 0.3
+Probability of "road closure": 0.2
+Probability of "gas in tank": 0.9
+
+Step 10 origin: C
+Step 10 destination: G
+Constraint(s): detour, construction
+Prerequisite(s): gas in tank
+Probability of "detour": 0.1
+Probability of "construction": 0.1
+Probability of "gas in tank": 0.9
+
+
+
+Desired path origin: A
+Desired path destination: H

@@ -1,0 +1,12 @@
+The most recent author of these files is Analia Castellanos.
+
+The main program is possibilistic_system.py.  This imports visualize.py.  The file input.txt is read as input; final_path.pgn is the output.  There are three different input files as test cases.
+
+Run
+
+> py possibilistic_system.py
+
+This produces the output text showing the results and the file final_path.png
+
+Note: You need to have installed the Python modules numpy and matplotlib. 
+ 
